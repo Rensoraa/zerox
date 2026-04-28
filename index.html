@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zerox cz — About Me</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Bebas+Neue&family=Exo+2:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="favicon.png">
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader">
+    <canvas id="loader-canvas"></canvas>
+    <div class="loader-inner">
+      <div class="loader-hex-ring"></div>
+      <div class="loader-hex-ring r2"></div>
+      <div class="loader-hex-ring r3"></div>
+      <div class="loader-logo">
+        <span class="loader-z">Z</span><span class="loader-x">X</span>
+      </div>
+      <div class="loader-bars">
+        <div class="lb"></div><div class="lb"></div><div class="lb"></div>
+        <div class="lb"></div><div class="lb"></div><div class="lb"></div>
+        <div class="lb"></div><div class="lb"></div>
+      </div>
+      <div class="loader-scan"></div>
+    </div>
+    <div class="loader-corners">
+      <span class="lc tl"></span>
+      <span class="lc tr"></span>
+      <span class="lc bl"></span>
+      <span class="lc br"></span>
+    </div>
+    <div class="loader-text-bottom">
+      <span class="lt-label">INITIALIZING</span>
+      <span class="lt-dots"><span>.</span><span>.</span><span>.</span></span>
+    </div>
+    <div class="loader-glitch-lines">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="loader-progress-track">
+      <div class="loader-progress-fill" id="loaderProgress"></div>
+      <span class="loader-pct" id="loaderPct">0%</span>
+    </div>
+    <!-- particle sparks -->
+    <div class="loader-sparks" id="sparks"></div>
+  </div>
+
+  <!-- ===== MAIN SITE ===== -->
+  <div id="site" class="hidden">
+
+    <!-- Background effects -->
+    <div class="bg-grid"></div>
+    <div class="bg-vignette"></div>
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- NAV -->
+    <nav class="nav">
+      <div class="nav-logo">ZX<span class="nav-dot">◆</span></div>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#games">Games</a>
+        <a href="#valorant">Valorant</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-tag">PLAYER PROFILE</div>
+      <h1 class="hero-name">
+        <span class="hero-n1">Zerox</span>
+        <span class="hero-n2">CZ</span>
+      </h1>
+      <div class="hero-sub">Czech Republic &nbsp;·&nbsp; Age 14 &nbsp;·&nbsp; Gamer</div>
+      <div class="hero-divider"><span></span><span class="hd-icon">◆</span><span></span></div>
+      <p class="hero-desc">Full-time grinder. Valorant ranked player, Roblox fanatic, Alchemy Factory enjoyer, and overall digital menace from the Czech Republic.</p>
+      <div class="hero-badges">
+        <span class="badge">🇨🇿 Czech</span>
+        <span class="badge">🎮 Valorant</span>
+        <span class="badge">🧱 Roblox</span>
+        <span class="badge">⚗️ Alchemy Factory</span>
+      </div>
+      <div class="hero-scroll-hint">SCROLL DOWN ↓</div>
+    </section>
+
+    <!-- GAMES -->
+    <section id="games" class="section">
+      <div class="section-label">// GAMES</div>
+      <h2 class="section-title">What I Play</h2>
+      <div class="games-grid">
+
+        <div class="game-card" data-game="valorant">
+          <div class="game-card-glow"></div>
+          <div class="game-card-icon">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Valorant_logo_-_pink_color_version.svg/512px-Valorant_logo_-_pink_color_version.svg.png" alt="Valorant" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+            <div class="fallback-icon" style="display:none">⚡</div>
+          </div>
+          <div class="game-card-content">
+            <h3>VALORANT</h3>
+            <p>Tactical FPS grind on EU servers. Currently pushing Silver and climbing the ladder one round at a time.</p>
+            <div class="game-tag">EU Server · Ranked</div>
+          </div>
+          <div class="game-card-accent"></div>
+        </div>
+
+        <div class="game-card" data-game="roblox">
+          <div class="game-card-glow"></div>
+          <div class="game-card-icon">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Roblox_2022_logo.svg/512px-Roblox_2022_logo.svg.png" alt="Roblox" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+            <div class="fallback-icon" style="display:none">🧱</div>
+          </div>
+          <div class="game-card-content">
+            <h3>ROBLOX</h3>
+            <p>Deep in the Roblox universe. Exploring experiences, playing games, and spending way too much time on the platform.</p>
+            <div class="game-tag">Roblox Platform · Player</div>
+          </div>
+          <div class="game-card-accent"></div>
+        </div>
+
+        <div class="game-card" data-game="alchemy">
+          <div class="game-card-glow"></div>
+          <div class="game-card-icon">
+            <div class="fallback-icon">⚗️</div>
+          </div>
+          <div class="game-card-content">
+            <h3>ALCHEMY FACTORY</h3>
+            <p>A Roblox favourite. Mixing elements, discovering recipes, and brewing up chaos in Alchemy Factory.</p>
+            <div class="game-tag">Roblox · Alchemy Factory</div>
+          </div>
+          <div class="game-card-accent"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VALORANT RANK -->
+    <section id="valorant" class="section valorant-section">
+      <div class="section-label">// RANKED STATS</div>
+      <h2 class="section-title">Valorant Rank</h2>
+      <div class="rank-card" id="rankCard">
+        <div class="rank-loading" id="rankLoading">
+          <div class="rank-spinner"></div>
+          <span>Fetching rank data…</span>
+        </div>
+        <div class="rank-content hidden" id="rankContent">
+          <div class="rank-left">
+            <div class="rank-emblem">
+              <img id="rankImg" src="" alt="Rank" />
+              <div class="rank-glow-ring"></div>
+            </div>
+            <div class="rank-info">
+              <div class="rank-tier" id="rankTier">...</div>
+              <div class="rank-elo">ELO: <span id="rankElo">...</span></div>
+              <div class="rank-lp">RR in Tier: <span id="rankLP">...</span></div>
+            </div>
+          </div>
+          <div class="rank-right">
+            <div class="rank-stat">
+              <span class="rs-label">Last Game</span>
+              <span class="rs-value" id="rankLastGame">...</span>
+            </div>
+            <div class="rank-stat">
+              <span class="rs-label">Peak Rank</span>
+              <span class="rs-value" id="rankPeak">...</span>
+            </div>
+            <div class="rank-stat">
+              <span class="rs-label">Server</span>
+              <span class="rs-value">EU</span>
+            </div>
+            <div class="rank-stat">
+              <span class="rs-label">Username</span>
+              <span class="rs-value">Zerox cz<span style="color:var(--red)">#Gohum</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="rank-error hidden" id="rankError">Could not load rank data.</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+      <div class="section-label">// ABOUT ME</div>
+      <h2 class="section-title">Who Am I?</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-icon">🇨🇿</div>
+          <h4>Origin</h4>
+          <p>Born and based in the Czech Republic. Representing CZ in every lobby.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">🎂</div>
+          <h4>Age</h4>
+          <p>14 years old. Young, hungry, and already putting in the hours.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">🎮</div>
+          <h4>Passion</h4>
+          <p>Gaming is life. Whether it's clutching rounds in Valorant or grinding Roblox, always in the zone.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">📈</div>
+          <h4>Mindset</h4>
+          <p>Always grinding. Always improving. The rank will climb.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-logo">ZX<span style="color:var(--red)">◆</span></div>
+      <p>Zerox cz · Czech Republic · 2026</p>
+      <div class="footer-line"></div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
